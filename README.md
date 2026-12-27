@@ -1,9 +1,4 @@
-
-
-
-![Banner](https://cdn.pixabay.com/photo/2018/05/20/14/16/matrix-3415878_1280.jpg)
-
-
+![Banner](./banner.png)
 <div align="center">
 
 # 👨🏻‍💻 Hallo und herzlich willkommen!
