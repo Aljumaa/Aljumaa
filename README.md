@@ -1,4 +1,4 @@
-![Banner](./banner.png)
+![Banner](./img/banner.png)
 <div align="center">
 
 # 👨🏻‍💻 Hallo und herzlich willkommen!
@@ -23,7 +23,7 @@
 
 | HTML5 | CSS3 | JavaScript | Vue.js | Bootstrap | WordPress |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| <img src="https://cdn-icons-png.flaticon.com/128/16020/16020759.png" width="40" height="40" alt="HTML5" /> | <img src="https://cdn-icons-png.flaticon.com/128/732/732190.png" width="40" height="40" alt="CSS3" /> | <img src="https://cdn-icons-png.flaticon.com/128/15484/15484303.png" width="40" height="40" alt="JavaScript" /> | <img src="https://cdn-icons-png.flaticon.com/128/15484/15484278.png" width="40" height="40" alt="Vue.js" /> | <img src="https://cdn-icons-png.flaticon.com/128/5968/5968672.png" width="40" height="40" alt="Bootstrap" /> | <img src="https://cdn-icons-png.flaticon.com/128/2175/2175321.png" width="40" height="40" alt="WordPress" /> |
+| <img src="./img/html.png" width="40" height="40" alt="HTML5" /> | <img src="./img/css.png" width="40" height="40" alt="CSS3" /> | <img src="./img/javascript.png" width="40" height="40" alt="JavaScript" /> | <img src="./img/vue.png" width="40" height="40" alt="Vue.js" /> | <img src="./img/bootstrap.png" width="40" height="40" alt="Bootstrap" /> | <img src="./img/wordpress.png" width="40" height="40" alt="WordPress" /> |
 
 ---
 </div>
