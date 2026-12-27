@@ -13,7 +13,7 @@
 
 ### 🚀 Über mich
 - 💻 Aktuell arbeite ich an spannenden **Web-Challenges** und modernen Frontend-Projekten.
-- 🌱 Ständig dabei, meine Kenntnisse in **JavaScript** zu vertiefen.
+- 🌱 Kontinuierliche Vertiefung meiner Kenntnisse in **HTML**, **CSS**, **JavaScript** sowie modernen Frameworks wie **React** und **Vue** durch praktische Anwendung.
 - 🎯 Mein Ziel: Benutzerfreundliche, schnelle und ästhetische Webanwendungen entwickeln.
 
 ---
@@ -29,7 +29,7 @@
 </div>
 
 ### 📂 Aktuelle Projekte
-- **Web-Challenges**: Eine Sammlung meiner praktischen Übungen und Projekte in HTML, CSS und JavaScript.
+- 🚩 **Web-Challenges**: Eine Sammlung meiner praktischen Übungen und Projekte in HTML, CSS und JavaScript.
 
 ---
 
